@@ -55,3 +55,12 @@ Post-pruning: grow fully, then remove branches that do not help on validation da
 | Easy to interpret | Overfits when deep |
 | No scaling needed | Unstable to small data changes |
 | Captures non-linearity | Greedy, so not globally optimal |
+
+## Gini reduction and other points
+Gini(parent) minus weighted Gini(children). For Outlook: $0.459-0.343=0.116$.
+
+Numeric features: test thresholds midway between sorted values.
+
+Leaf class probability = class count / rows in leaf.
+
+Regression tree: a leaf predicts the mean. Targets 400 and 440 give 420.

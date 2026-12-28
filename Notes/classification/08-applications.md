@@ -35,3 +35,26 @@ Data: labelled emails. Features: words, links, sender.
 Models: Multinomial Naive Bayes, logistic regression.
 Metric: precision matters, since losing a real email is costly.
 Challenge: spammers change wording, so retrain regularly.
+
+## Other case studies
+
+| Case | Features | Watch for |
+|---|---|---|
+| Student pass/fail | Attendance, marks | Post-exam data leakage |
+| Loan risk | Income, credit score, repayment history | Bias in past approvals |
+| Medical diagnosis | Glucose, BMI, age | False negatives |
+| Churn | Complaints, usage, tenure | Use a time-based split |
+| Fraud | Amount, location, velocity | Heavy imbalance |
+| Crop disease | Colour, texture, lesions | Test on unseen farms |
+
+Case study answer: target, one observation, features, labels, costly error, split, metric.
+
+## Topic classification case study
+Data: 20 Newsgroups (space, baseball, medicine, graphics).
+Features: TF-IDF with unigrams and bigrams, fitted inside the pipeline.
+Models: KNN (cosine), logistic regression, Multinomial NB, trees and ensembles.
+Gradient boosting uses Truncated SVD to make dense features.
+Evaluation: macro F1 and stratified 3-fold CV.
+
+## Ethics
+Consent, privacy, unequal error rates across groups, adversarial inputs, human review and drift monitoring.

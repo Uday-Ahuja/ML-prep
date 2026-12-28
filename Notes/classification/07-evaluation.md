@@ -50,3 +50,12 @@ Resample (such as SMOTE) only inside the training folds.
 | Fix | More complexity, less penalty | More data, more penalty |
 
 L2 shrinks weights. L1 can zero them and so selects features. Other selection methods: filter and wrapper.
+
+## Class imbalance
+- Class weights: $w_k=\frac{n}{K\,n_k}$. With 1000 samples, 2 classes and 100 minority, the weight is 5.
+- Oversampling, SMOTE or undersampling, on training folds only.
+- Threshold tuning.
+
+## Macro and weighted F1
+Macro averages class F1 equally. Weighted averages by class size.
+Example: F1 of 0.9, 0.8, 0.4 gives macro 0.70.

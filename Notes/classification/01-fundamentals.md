@@ -36,3 +36,16 @@ The surface where the predicted class changes.
 | Decision tree | Axis-parallel steps |
 | Gaussian Bayes, equal covariance | Linear |
 | Gaussian Bayes, unequal covariance | Quadratic |
+
+## Workflow and preprocessing
+Define, collect, split, preprocess, train, tune, test once, monitor.
+
+| Issue | Treatment |
+|---|---|
+| Missing numbers | Median imputation |
+| Missing categories | "Unknown" or mode |
+| Skewed values | Log transform |
+| Duplicates | Remove before splitting |
+| ID columns | Drop |
+
+Feature selection keeps original features. Feature extraction creates new ones (PCA, SVD, TF-IDF).

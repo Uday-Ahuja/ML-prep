@@ -54,3 +54,18 @@ Example: $F=50$, target $60$, residual $10$. If the tree predicts $10$ and $\eta
 | Overfitting with more trees | Unlikely | Unlikely | Possible |
 
 Ensembles are usually more accurate than one tree but harder to interpret.
+
+## Voting
+Hard voting takes the majority class. Soft voting averages probabilities.
+
+Example: $P(class\ 1)=0.9,0.4,0.4$. Hard vote gives 0. Soft vote averages 0.567, so 1.
+
+## Tuning
+Grid search tries every combination. Random search samples them. Nested CV gives a less biased score when tuning on small data.
+
+| Model | Tune |
+|---|---|
+| Tree | Depth, leaf size, pruning |
+| Random forest | Trees, features per split |
+| Boosting | Learning rate, trees, depth |
+| SVM | $C$, kernel, $\gamma$ |

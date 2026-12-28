@@ -58,3 +58,31 @@ Equal variance gives a linear boundary. Unequal variance gives a quadratic one.
 | Very fast | Independence rarely holds |
 | Works with little data | Probabilities are often overconfident |
 | Good for text | Gaussian form may not fit the data |
+
+## Decision rules
+ML: $\arg\max_k P(x\mid C_k)$. MAP: $\arg\max_k P(x\mid C_k)P(C_k)$.
+
+Cost threshold: predict positive if $p>\frac{C_{FP}}{C_{FP}+C_{FN}}$. With costs 100 and 10, $p>0.909$.
+
+Reject option: send the case to a human when no posterior is high enough.
+
+## Generative vs discriminative
+
+| | Generative | Discriminative |
+|---|---|---|
+| Learns | $P(x\mid C)$, $P(C)$ | $P(C\mid x)$ or boundary |
+| Examples | Naive Bayes | Logistic regression, SVM |
+
+## Log scores
+$$\ln P(C)+\sum_j\ln P(x_j\mid C)$$
+Avoids numerical underflow.
+
+Categorical NB handles discrete categories such as Outlook.
+
+## Covariance and boundary
+
+| Covariance | Boundary |
+|---|---|
+| Shared | Linear |
+| Class-specific | Quadratic |
+| Diagonal per class (Gaussian NB) | Usually quadratic |
